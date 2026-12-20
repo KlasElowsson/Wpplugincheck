@@ -1,0 +1,2424 @@
+[
+  {
+    "slug": "display-widgets",
+    "name": "Display Widgets",
+    "category": "Security",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Jan 30, 2021 (reason: Security Issue, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2021-01-30",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/display-widgets/",
+    "summary": "Showed or hid widgets on chosen pages, posts or devices. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "widget-context",
+        "name": "Widget Context",
+        "active_installs": 30000,
+        "last_updated": "2026-10-09",
+        "tested_up_to": "7.1.5",
+        "rating": 4.5,
+        "num_ratings": 98,
+        "wp_org_url": "https://wordpress.org/plugins/widget-context/",
+        "note": "Lets you show or hide widgets by page, post type, URL or device, and it is actively maintained."
+      },
+      {
+        "slug": "jetpack",
+        "name": "Jetpack – AI Agents & MCP, Security, Backup & Analytics",
+        "active_installs": 3000000,
+        "last_updated": "2026-12-09",
+        "tested_up_to": "7.1.5",
+        "rating": 3.8,
+        "num_ratings": 2416,
+        "wp_org_url": "https://wordpress.org/plugins/jetpack/",
+        "note": "Jetpack's widget visibility module controls where widgets appear using simple rules."
+      }
+    ]
+  },
+  {
+    "slug": "captcha",
+    "name": "Captcha",
+    "category": "Security",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Dec 22, 2017 (reason: Security Issue, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2017-12-22",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/captcha/",
+    "summary": "Added CAPTCHA challenges to login, registration and comment forms to block spam bots. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "advanced-nocaptcha-recaptcha",
+        "name": "CAPTCHA 4WP – Antispam CAPTCHA solution for WordPress",
+        "active_installs": 100000,
+        "last_updated": "2026-08-25",
+        "tested_up_to": "7.1.5",
+        "rating": 3.2,
+        "num_ratings": 269,
+        "wp_org_url": "https://wordpress.org/plugins/advanced-nocaptcha-recaptcha/",
+        "note": "Adds Google reCAPTCHA or Cloudflare Turnstile to login, registration, comment and form plugins."
+      },
+      {
+        "slug": "google-captcha",
+        "name": "reCaptcha by BestWebSoft",
+        "active_installs": 100000,
+        "last_updated": "2026-12-16",
+        "tested_up_to": "7.2",
+        "rating": 3.9,
+        "num_ratings": 391,
+        "wp_org_url": "https://wordpress.org/plugins/google-captcha/",
+        "note": "BestWebSoft's reCAPTCHA plugin protects login, registration, password reset and comment forms."
+      }
+    ]
+  },
+  {
+    "slug": "rename-wp-login",
+    "name": "Rename wp-login.php",
+    "category": "Security",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Jun 13, 2022 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2022-06-13",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/rename-wp-login/",
+    "summary": "Changed the default wp-login.php address to a custom login URL to cut brute-force attempts. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "wps-hide-login",
+        "name": "WPS Hide Login",
+        "active_installs": 2000000,
+        "last_updated": "2026-12-18",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 2115,
+        "wp_org_url": "https://wordpress.org/plugins/wps-hide-login/",
+        "note": "The most widely used login-URL changer; it renames the login page without rewriting core files."
+      },
+      {
+        "slug": "change-wp-admin-login",
+        "name": "All In One Login",
+        "active_installs": 50000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 3.6,
+        "num_ratings": 35,
+        "wp_org_url": "https://wordpress.org/plugins/change-wp-admin-login/",
+        "note": "Lets you set a custom login URL and redirect requests to the default login page."
+      }
+    ]
+  },
+  {
+    "slug": "wp-security-scan",
+    "name": "Acunetix WP Security",
+    "category": "Security",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Apr 24, 2023 (reason: Author Request, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2023-04-24",
+    "closure_reason": "author-request",
+    "wp_org_url": "https://wordpress.org/plugins/wp-security-scan/",
+    "summary": "Acunetix WP Security scanned for common WordPress weaknesses and suggested hardening steps. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "sucuri-scanner",
+        "name": "Sucuri Security – Auditing, Malware Scanner and Security Hardening",
+        "active_installs": 600000,
+        "last_updated": "2026-12-03",
+        "tested_up_to": "7.1.5",
+        "rating": 4.2,
+        "num_ratings": 385,
+        "wp_org_url": "https://wordpress.org/plugins/sucuri-scanner/",
+        "note": "Sucuri's scanner checks file integrity, monitors changes and audits security hardening."
+      },
+      {
+        "slug": "wordfence",
+        "name": "Wordfence Security – Firewall, Malware Scan, and Login Security",
+        "active_installs": 5000000,
+        "last_updated": "2026-12-09",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 5080,
+        "wp_org_url": "https://wordpress.org/plugins/wordfence/",
+        "note": "Wordfence adds a firewall, malware scanner and login protection with frequent updates."
+      }
+    ]
+  },
+  {
+    "slug": "bad-behavior",
+    "name": "Bad Behavior",
+    "category": "Security",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Nov 4, 2022 (reason: Guideline Violation).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2022-11-04",
+    "closure_reason": "guideline-violation",
+    "wp_org_url": "https://wordpress.org/plugins/bad-behavior/",
+    "summary": "Blocked spam bots and malicious requests by analysing HTTP headers and behaviour. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "block-bad-queries",
+        "name": "BBQ Firewall – Fast & Powerful Firewall Security",
+        "active_installs": 100000,
+        "last_updated": "2026-11-06",
+        "tested_up_to": "7.2",
+        "rating": 4.9,
+        "num_ratings": 161,
+        "wp_org_url": "https://wordpress.org/plugins/block-bad-queries/",
+        "note": "BBQ Firewall blocks malicious query strings and requests with almost no setup."
+      },
+      {
+        "slug": "all-in-one-wp-security-and-firewall",
+        "name": "All-In-One Security (AIOS) – Security and Firewall",
+        "active_installs": 1000000,
+        "last_updated": "2026-11-18",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 1722,
+        "wp_org_url": "https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/",
+        "note": "All-In-One Security combines a firewall, login lockdown and hardening in one maintained plugin."
+      }
+    ]
+  },
+  {
+    "slug": "stealth-login-page",
+    "name": "Stealth Login Page",
+    "category": "Security",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Apr 15, 2020 (reason: Unused, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2020-04-15",
+    "closure_reason": "unused",
+    "wp_org_url": "https://wordpress.org/plugins/stealth-login-page/",
+    "summary": "Moved the login form to a secret URL so bots could not find wp-login.php. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "wps-hide-login",
+        "name": "WPS Hide Login",
+        "active_installs": 2000000,
+        "last_updated": "2026-12-18",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 2115,
+        "wp_org_url": "https://wordpress.org/plugins/wps-hide-login/",
+        "note": "Renames the login URL and redirects the old login address, the same job Stealth Login Page did."
+      },
+      {
+        "slug": "loginizer",
+        "name": "Loginizer",
+        "active_installs": 1000000,
+        "last_updated": "2026-11-19",
+        "tested_up_to": "7.1.5",
+        "rating": 4.8,
+        "num_ratings": 1034,
+        "wp_org_url": "https://wordpress.org/plugins/loginizer/",
+        "note": "Loginizer limits failed logins and adds two-factor authentication to protect the login page."
+      }
+    ]
+  },
+  {
+    "slug": "limit-login-attempts",
+    "name": "Limit Login Attempts",
+    "category": "Security",
+    "status": "stale",
+    "status_reason": "Last updated Apr 4, 2023 (3.7 years ago), over 2 years without an update; tested only up to WordPress 6.2.16.",
+    "last_updated": "2023-04-04",
+    "active_installs": 200000,
+    "wp_org_url": "https://wordpress.org/plugins/limit-login-attempts/",
+    "summary": "Limited repeated failed login attempts from the same IP address. Switch because it has not been updated in over 2 years and may not be compatible or secure on current WordPress.",
+    "replacements": [
+      {
+        "slug": "limit-login-attempts-reloaded",
+        "name": "Limit Login Attempts Security – Login Security, 2FA, Firewall, Brute Force Prevention",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-11",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 1498,
+        "wp_org_url": "https://wordpress.org/plugins/limit-login-attempts-reloaded/",
+        "note": "The maintained successor of Limit Login Attempts, adding 2FA and firewall features."
+      },
+      {
+        "slug": "loginizer",
+        "name": "Loginizer",
+        "active_installs": 1000000,
+        "last_updated": "2026-11-19",
+        "tested_up_to": "7.1.5",
+        "rating": 4.8,
+        "num_ratings": 1034,
+        "wp_org_url": "https://wordpress.org/plugins/loginizer/",
+        "note": "Loginizer blocks brute-force logins and offers two-factor authentication."
+      }
+    ]
+  },
+  {
+    "slug": "login-security-solution",
+    "name": "Login Security Solution",
+    "category": "Security",
+    "status": "stale",
+    "status_reason": "Last updated Nov 28, 2017 (9.1 years ago), over 2 years without an update; tested only up to WordPress 4.4.34.",
+    "last_updated": "2017-11-28",
+    "active_installs": 3000,
+    "wp_org_url": "https://wordpress.org/plugins/login-security-solution/",
+    "summary": "Hardened the login form with attempt limits, lockouts and login notifications. Switch because it has not been updated in over 2 years and may not be compatible or secure on current WordPress.",
+    "replacements": [
+      {
+        "slug": "limit-login-attempts-reloaded",
+        "name": "Limit Login Attempts Security – Login Security, 2FA, Firewall, Brute Force Prevention",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-11",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 1498,
+        "wp_org_url": "https://wordpress.org/plugins/limit-login-attempts-reloaded/",
+        "note": "Actively maintained login protection with lockouts, 2FA and logs."
+      },
+      {
+        "slug": "login-lockdown",
+        "name": "Login Lockdown & Protection",
+        "active_installs": 100000,
+        "last_updated": "2026-12-03",
+        "tested_up_to": "7.2",
+        "rating": 4.3,
+        "num_ratings": 61,
+        "wp_org_url": "https://wordpress.org/plugins/login-lockdown/",
+        "note": "Login Lockdown blocks IPs after repeated failed logins and is kept up to date."
+      }
+    ]
+  },
+  {
+    "slug": "exploit-scanner",
+    "name": "Exploit Scanner",
+    "category": "Security",
+    "status": "stale",
+    "status_reason": "Last updated Nov 28, 2017 (9.1 years ago), over 2 years without an update; tested only up to WordPress 4.7.40.",
+    "last_updated": "2017-11-28",
+    "active_installs": 7000,
+    "wp_org_url": "https://wordpress.org/plugins/exploit-scanner/",
+    "summary": "Scanned posts and files for suspicious code such as hidden iframes or obfuscated scripts. Switch because it has not been updated in over 2 years and may not be compatible or secure on current WordPress.",
+    "replacements": [
+      {
+        "slug": "sucuri-scanner",
+        "name": "Sucuri Security – Auditing, Malware Scanner and Security Hardening",
+        "active_installs": 600000,
+        "last_updated": "2026-12-03",
+        "tested_up_to": "7.1.5",
+        "rating": 4.2,
+        "num_ratings": 385,
+        "wp_org_url": "https://wordpress.org/plugins/sucuri-scanner/",
+        "note": "Scans files for malware and checks core files against the official WordPress versions."
+      },
+      {
+        "slug": "wordfence",
+        "name": "Wordfence Security – Firewall, Malware Scan, and Login Security",
+        "active_installs": 5000000,
+        "last_updated": "2026-12-09",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 5080,
+        "wp_org_url": "https://wordpress.org/plugins/wordfence/",
+        "note": "Wordfence's malware scanner finds injected code, backdoors and modified core files."
+      }
+    ]
+  },
+  {
+    "slug": "lockdown-wp-admin",
+    "name": "Lockdown WP Admin",
+    "category": "Security",
+    "status": "stale",
+    "status_reason": "Last updated Nov 28, 2017 (9.1 years ago), over 2 years without an update; tested only up to WordPress 4.3.34.",
+    "last_updated": "2017-11-28",
+    "active_installs": 10000,
+    "wp_org_url": "https://wordpress.org/plugins/lockdown-wp-admin/",
+    "summary": "Restricted access to wp-admin and the login page by IP address. Switch because it has not been updated in over 2 years and may not be compatible or secure on current WordPress.",
+    "replacements": [
+      {
+        "slug": "all-in-one-wp-security-and-firewall",
+        "name": "All-In-One Security (AIOS) – Security and Firewall",
+        "active_installs": 1000000,
+        "last_updated": "2026-11-18",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 1722,
+        "wp_org_url": "https://wordpress.org/plugins/all-in-one-wp-security-and-firewall/",
+        "note": "Includes login lockdown, IP blocking and admin protection in an actively maintained package."
+      },
+      {
+        "slug": "wp-simple-firewall",
+        "name": "Shield – Multi-Layer Site Security & Expert Guidance in One",
+        "active_installs": 30000,
+        "last_updated": "2026-12-18",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 1039,
+        "wp_org_url": "https://wordpress.org/plugins/wp-simple-firewall/",
+        "note": "Shield Security offers login protection, access rules and a firewall with regular updates."
+      }
+    ]
+  },
+  {
+    "slug": "seo-automatic-links",
+    "name": "SEO Smart Links",
+    "category": "SEO",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Sep 5, 2022 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2022-09-05",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/seo-automatic-links/",
+    "summary": "SEO Smart Links automatically turned chosen keywords into internal or affiliate links. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "internal-links",
+        "name": "Internal Link Juicer: SEO Auto Linker for WordPress",
+        "active_installs": 100000,
+        "last_updated": "2026-11-18",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 539,
+        "wp_org_url": "https://wordpress.org/plugins/internal-links/",
+        "note": "Internal Link Juicer automatically links keywords to your own pages, replacing auto-linking plugins."
+      },
+      {
+        "slug": "wordpress-seo",
+        "name": "Yoast SEO – Advanced SEO with real-time guidance and built-in AI",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 27829,
+        "wp_org_url": "https://wordpress.org/plugins/wordpress-seo/",
+        "note": "Yoast SEO covers core on-page SEO, and internal linking suggestions come with it."
+      }
+    ]
+  },
+  {
+    "slug": "platinum-seo-pack",
+    "name": "Platinum SEO",
+    "category": "SEO",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Feb 2, 2024 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2024-02-02",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/platinum-seo-pack/",
+    "summary": "An all-in-one SEO plugin for titles, meta descriptions, canonical URLs and indexing settings. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "wordpress-seo",
+        "name": "Yoast SEO – Advanced SEO with real-time guidance and built-in AI",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 27829,
+        "wp_org_url": "https://wordpress.org/plugins/wordpress-seo/",
+        "note": "Yoast SEO is the most installed SEO plugin and handles titles, meta, sitemaps and schema."
+      },
+      {
+        "slug": "seo-by-rank-math",
+        "name": "Rank Math SEO – Advanced Schema & AI SEO Tools to Dominate SEO Rankings",
+        "active_installs": 4000000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 7544,
+        "wp_org_url": "https://wordpress.org/plugins/seo-by-rank-math/",
+        "note": "Rank Math SEO offers titles, meta, schema and sitemaps with an easy setup wizard."
+      }
+    ]
+  },
+  {
+    "slug": "add-meta-tags",
+    "name": "Add Meta Tags",
+    "category": "SEO",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on May 13, 2018 (reason: Author Request, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2018-05-13",
+    "closure_reason": "author-request",
+    "wp_org_url": "https://wordpress.org/plugins/add-meta-tags/",
+    "summary": "Added meta description, keywords and Open Graph tags to posts and pages. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "all-in-one-seo-pack",
+        "name": "All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)",
+        "active_installs": 2000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 5260,
+        "wp_org_url": "https://wordpress.org/plugins/all-in-one-seo-pack/",
+        "note": "All in One SEO manages meta tags, social tags, sitemaps and schema."
+      },
+      {
+        "slug": "wordpress-seo",
+        "name": "Yoast SEO – Advanced SEO with real-time guidance and built-in AI",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 27829,
+        "wp_org_url": "https://wordpress.org/plugins/wordpress-seo/",
+        "note": "Yoast SEO adds meta descriptions and social previews automatically."
+      }
+    ]
+  },
+  {
+    "slug": "wp-meta-seo",
+    "name": "WP Meta SEO",
+    "category": "SEO",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Jun 17, 2026 (reason: Author Request, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-06-17",
+    "closure_reason": "author-request",
+    "wp_org_url": "https://wordpress.org/plugins/wp-meta-seo/",
+    "summary": "JoomUnited's WP Meta SEO edited meta titles and descriptions in bulk and optimised image data. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "seo-by-rank-math",
+        "name": "Rank Math SEO – Advanced Schema & AI SEO Tools to Dominate SEO Rankings",
+        "active_installs": 4000000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 7544,
+        "wp_org_url": "https://wordpress.org/plugins/seo-by-rank-math/",
+        "note": "Rank Math includes a bulk editor for SEO titles and descriptions."
+      },
+      {
+        "slug": "all-in-one-seo-pack",
+        "name": "All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)",
+        "active_installs": 2000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 5260,
+        "wp_org_url": "https://wordpress.org/plugins/all-in-one-seo-pack/",
+        "note": "All in One SEO offers bulk editing of meta titles and descriptions in its overview."
+      }
+    ]
+  },
+  {
+    "slug": "seo-meta-tags",
+    "name": "Seo Meta Tags",
+    "category": "SEO",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Mar 31, 2025 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2025-03-31",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/seo-meta-tags/",
+    "summary": "Added custom meta tags such as description and keywords to the site header. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "wordpress-seo",
+        "name": "Yoast SEO – Advanced SEO with real-time guidance and built-in AI",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 27829,
+        "wp_org_url": "https://wordpress.org/plugins/wordpress-seo/",
+        "note": "Yoast SEO generates meta and social tags for every post and page."
+      },
+      {
+        "slug": "all-in-one-seo-pack",
+        "name": "All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)",
+        "active_installs": 2000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 5260,
+        "wp_org_url": "https://wordpress.org/plugins/all-in-one-seo-pack/",
+        "note": "All in One SEO manages meta tags and social sharing data."
+      }
+    ]
+  },
+  {
+    "slug": "bwp-google-xml-sitemaps",
+    "name": "Better WordPress Google XML Sitemaps (support Sitemap Index, Multi-site and Google News)",
+    "category": "SEO",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Feb 14, 2022 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2022-02-14",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/bwp-google-xml-sitemaps/",
+    "summary": "Better WordPress Google XML Sitemaps generated XML sitemaps, including sitemap indexes and Google News. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "google-sitemap-generator",
+        "name": "XML Sitemap Generator for Google",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-03",
+        "tested_up_to": "7.1.5",
+        "rating": 4.8,
+        "num_ratings": 2234,
+        "wp_org_url": "https://wordpress.org/plugins/google-sitemap-generator/",
+        "note": "XML Sitemap Generator for Google creates and updates XML sitemaps automatically."
+      },
+      {
+        "slug": "wordpress-seo",
+        "name": "Yoast SEO – Advanced SEO with real-time guidance and built-in AI",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 27829,
+        "wp_org_url": "https://wordpress.org/plugins/wordpress-seo/",
+        "note": "Yoast SEO builds XML sitemaps and news sitemaps as part of its SEO toolkit."
+      }
+    ]
+  },
+  {
+    "slug": "wp-seo-structured-data-schema",
+    "name": "WP SEO Structured Data Schema",
+    "category": "SEO",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on May 4, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-05-04",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/wp-seo-structured-data-schema/",
+    "summary": "Added schema.org structured data markup to posts and pages for rich search results. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "schema-and-structured-data-for-wp",
+        "name": "Schema & Structured Data for WP & AMP",
+        "active_installs": 100000,
+        "last_updated": "2026-12-19",
+        "tested_up_to": "7.2",
+        "rating": 4.5,
+        "num_ratings": 252,
+        "wp_org_url": "https://wordpress.org/plugins/schema-and-structured-data-for-wp/",
+        "note": "Schema & Structured Data for WP adds many schema types with a simple interface."
+      },
+      {
+        "slug": "seo-by-rank-math",
+        "name": "Rank Math SEO – Advanced Schema & AI SEO Tools to Dominate SEO Rankings",
+        "active_installs": 4000000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 7544,
+        "wp_org_url": "https://wordpress.org/plugins/seo-by-rank-math/",
+        "note": "Rank Math SEO includes a built-in schema generator for many content types."
+      }
+    ]
+  },
+  {
+    "slug": "seo-ultimate",
+    "name": "SEO Ultimate",
+    "category": "SEO",
+    "status": "stale",
+    "status_reason": "Last updated Nov 3, 2016 (10.1 years ago), over 2 years without an update; tested only up to WordPress 4.6.30.",
+    "last_updated": "2016-11-03",
+    "active_installs": 10000,
+    "wp_org_url": "https://wordpress.org/plugins/seo-ultimate/",
+    "summary": "An all-in-one SEO suite for titles, meta tags, Open Graph, 404 monitoring and more. Switch because it has not been updated in over 2 years and may not be compatible or secure on current WordPress.",
+    "replacements": [
+      {
+        "slug": "wordpress-seo",
+        "name": "Yoast SEO – Advanced SEO with real-time guidance and built-in AI",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 27829,
+        "wp_org_url": "https://wordpress.org/plugins/wordpress-seo/",
+        "note": "Yoast SEO replaces old all-in-one SEO suites with actively maintained features."
+      },
+      {
+        "slug": "all-in-one-seo-pack",
+        "name": "All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)",
+        "active_installs": 2000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 5260,
+        "wp_org_url": "https://wordpress.org/plugins/all-in-one-seo-pack/",
+        "note": "All in One SEO provides titles, meta, sitemaps, schema and redirects."
+      }
+    ]
+  },
+  {
+    "slug": "seo-image",
+    "name": "SEO Friendly Images",
+    "category": "SEO",
+    "status": "stale",
+    "status_reason": "Last updated Nov 28, 2017 (9.1 years ago), over 2 years without an update; tested only up to WordPress 4.1.42.",
+    "last_updated": "2017-11-28",
+    "active_installs": 10000,
+    "wp_org_url": "https://wordpress.org/plugins/seo-image/",
+    "summary": "SEO Friendly Images automatically added alt and title attributes to images for search engines. Switch because it has not been updated in over 2 years and may not be compatible or secure on current WordPress.",
+    "replacements": [
+      {
+        "slug": "seo-optimized-images",
+        "name": "SEO Optimized Images",
+        "active_installs": 10000,
+        "last_updated": "2026-09-18",
+        "tested_up_to": "7.1.5",
+        "rating": 4.0,
+        "num_ratings": 27,
+        "wp_org_url": "https://wordpress.org/plugins/seo-optimized-images/",
+        "note": "Adds missing alt and title attributes to images automatically for SEO."
+      },
+      {
+        "slug": "wordpress-seo",
+        "name": "Yoast SEO – Advanced SEO with real-time guidance and built-in AI",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 27829,
+        "wp_org_url": "https://wordpress.org/plugins/wordpress-seo/",
+        "note": "Yoast SEO analyses image alt text as part of its content checks."
+      }
+    ]
+  },
+  {
+    "slug": "woocommerce-csvimport",
+    "name": "Woocommerce CSV importer",
+    "category": "WooCommerce",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Jan 26, 2018 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2018-01-26",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/woocommerce-csvimport/",
+    "summary": "Imported WooCommerce products from CSV files. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "product-import-export-for-woo",
+        "name": "Product Import Export for WooCommerce – CSV Product Importer & Exporter",
+        "active_installs": 80000,
+        "last_updated": "2026-11-19",
+        "tested_up_to": "7.2",
+        "rating": 4.6,
+        "num_ratings": 414,
+        "wp_org_url": "https://wordpress.org/plugins/product-import-export-for-woo/",
+        "note": "WebToffee's importer/exporter handles WooCommerce products via CSV with scheduling."
+      },
+      {
+        "slug": "woocommerce-exporter",
+        "name": "Store Exporter – Export WooCommerce Products, Orders, Subscriptions, Customers",
+        "active_installs": 6000,
+        "last_updated": "2026-11-24",
+        "tested_up_to": "7.1.5",
+        "rating": 4.1,
+        "num_ratings": 166,
+        "wp_org_url": "https://wordpress.org/plugins/woocommerce-exporter/",
+        "note": "Store Exporter exports WooCommerce products, orders and customers to CSV."
+      }
+    ]
+  },
+  {
+    "slug": "woocommerce-checkout-field-editor",
+    "name": "Woocommerce checkout field editor",
+    "category": "WooCommerce",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Nov 28, 2017 (reason: Unknown).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2017-11-28",
+    "closure_reason": "unknown",
+    "wp_org_url": "https://wordpress.org/plugins/woocommerce-checkout-field-editor/",
+    "summary": "Added, removed and reordered fields on the WooCommerce checkout page. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "woo-checkout-field-editor-pro",
+        "name": "Checkout Field Editor (Checkout Manager) for WooCommerce",
+        "active_installs": 400000,
+        "last_updated": "2026-12-04",
+        "tested_up_to": "7.2",
+        "rating": 4.9,
+        "num_ratings": 1057,
+        "wp_org_url": "https://wordpress.org/plugins/woo-checkout-field-editor-pro/",
+        "note": "ThemeHigh's Checkout Field Editor adds, edits and rearranges checkout fields."
+      },
+      {
+        "slug": "woocommerce-checkout-manager",
+        "name": "Checkout Field Manager (Checkout Manager) for WooCommerce",
+        "active_installs": 80000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.1.5",
+        "rating": 4.5,
+        "num_ratings": 785,
+        "wp_org_url": "https://wordpress.org/plugins/woocommerce-checkout-manager/",
+        "note": "QuadLayers' Checkout Field Manager customises checkout fields with conditions."
+      }
+    ]
+  },
+  {
+    "slug": "woocommerce-gateway-paypal-express-checkout",
+    "name": "WooCommerce PayPal Checkout Payment Gateway",
+    "category": "WooCommerce",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Jul 9, 2024 (reason: Author Request, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2024-07-09",
+    "closure_reason": "author-request",
+    "wp_org_url": "https://wordpress.org/plugins/woocommerce-gateway-paypal-express-checkout/",
+    "summary": "The official PayPal Express Checkout / PayPal Checkout payment gateway for WooCommerce. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "woocommerce-paypal-payments",
+        "name": "WooCommerce PayPal Payments",
+        "active_installs": 700000,
+        "last_updated": "2026-12-07",
+        "tested_up_to": "7.2",
+        "rating": 2.9,
+        "num_ratings": 600,
+        "wp_org_url": "https://wordpress.org/plugins/woocommerce-paypal-payments/",
+        "note": "WooCommerce's current official PayPal gateway, replacing the retired PayPal Checkout plugin."
+      },
+      {
+        "slug": "woocommerce-payments",
+        "name": "WooPayments: Integrated WooCommerce Payments",
+        "active_installs": 800000,
+        "last_updated": "2026-12-10",
+        "tested_up_to": "7.2",
+        "rating": 3.5,
+        "num_ratings": 185,
+        "wp_org_url": "https://wordpress.org/plugins/woocommerce-payments/",
+        "note": "WooPayments accepts cards and other payment methods directly in WooCommerce."
+      }
+    ]
+  },
+  {
+    "slug": "woocommerce-bulk-discount",
+    "name": "WooCommerce Bulk Discount",
+    "category": "WooCommerce",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Jul 8, 2025 (reason: Licensing/Trademark Violation).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2025-07-08",
+    "closure_reason": "licensing-trademark-violation",
+    "wp_org_url": "https://wordpress.org/plugins/woocommerce-bulk-discount/",
+    "summary": "Applied bulk and quantity-based discounts to WooCommerce products. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "woo-discount-rules",
+        "name": "Discount Rules for WooCommerce",
+        "active_installs": 100000,
+        "last_updated": "2026-09-17",
+        "tested_up_to": "7.1.5",
+        "rating": 4.9,
+        "num_ratings": 1438,
+        "wp_org_url": "https://wordpress.org/plugins/woo-discount-rules/",
+        "note": "Discount Rules for WooCommerce handles bulk, quantity and cart discounts with flexible rules."
+      },
+      {
+        "slug": "woocommerce-jetpack",
+        "name": "Booster for WooCommerce – PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools",
+        "active_installs": 30000,
+        "last_updated": "2026-11-04",
+        "tested_up_to": "7.0.9",
+        "rating": 4.5,
+        "num_ratings": 541,
+        "wp_org_url": "https://wordpress.org/plugins/woocommerce-jetpack/",
+        "note": "Booster for WooCommerce bundles pricing, discount and store tools."
+      }
+    ]
+  },
+  {
+    "slug": "wc-smart-cod",
+    "name": "Smart COD for WooCommerce",
+    "category": "WooCommerce",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Dec 7, 2026 (reason: Author Request, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-12-07",
+    "closure_reason": "author-request",
+    "wp_org_url": "https://wordpress.org/plugins/wc-smart-cod/",
+    "summary": "Added cash-on-delivery fees, restrictions and verification to WooCommerce checkout. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "woocommerce-pay-for-payment",
+        "name": "Pay for Payment for WooCommerce – Payment Gateway Fees & Discounts",
+        "active_installs": 10000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 71,
+        "wp_org_url": "https://wordpress.org/plugins/woocommerce-pay-for-payment/",
+        "note": "Adds extra fees for chosen payment gateways such as cash on delivery."
+      },
+      {
+        "slug": "woocommerce-jetpack",
+        "name": "Booster for WooCommerce – PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools",
+        "active_installs": 30000,
+        "last_updated": "2026-11-04",
+        "tested_up_to": "7.0.9",
+        "rating": 4.5,
+        "num_ratings": 541,
+        "wp_org_url": "https://wordpress.org/plugins/woocommerce-jetpack/",
+        "note": "Booster for WooCommerce includes payment gateway fees and checkout controls."
+      }
+    ]
+  },
+  {
+    "slug": "catalog-mode-for-woocommerce",
+    "name": "Catalog Mode For WooCommerce",
+    "category": "WooCommerce",
+    "status": "stale",
+    "status_reason": "Last updated Mar 20, 2021 (5.8 years ago), over 2 years without an update; tested only up to WordPress 5.7.22.",
+    "last_updated": "2021-03-20",
+    "active_installs": 300,
+    "wp_org_url": "https://wordpress.org/plugins/catalog-mode-for-woocommerce/",
+    "summary": "Turned a WooCommerce shop into a catalogue by hiding prices or add-to-cart buttons. Switch because it has not been updated in over 2 years and may not be compatible or secure on current WordPress.",
+    "replacements": [
+      {
+        "slug": "yith-woocommerce-catalog-mode",
+        "name": "YITH WooCommerce Catalog Mode",
+        "active_installs": 60000,
+        "last_updated": "2026-12-01",
+        "tested_up_to": "7.1.5",
+        "rating": 3.7,
+        "num_ratings": 45,
+        "wp_org_url": "https://wordpress.org/plugins/yith-woocommerce-catalog-mode/",
+        "note": "YITH Catalog Mode hides prices and cart buttons and adds enquiry options."
+      },
+      {
+        "slug": "elex-woocommerce-catalog-mode",
+        "name": "ELEX WooCommerce Catalog Mode",
+        "active_installs": 10000,
+        "last_updated": "2026-09-22",
+        "tested_up_to": "7.1.5",
+        "rating": 4.7,
+        "num_ratings": 18,
+        "wp_org_url": "https://wordpress.org/plugins/elex-woocommerce-catalog-mode/",
+        "note": "ELEX Catalog Mode turns WooCommerce into a catalogue with enquiry forms."
+      }
+    ]
+  },
+  {
+    "slug": "ultimate-woocommerce-brands",
+    "name": "Ultimate WooCommerce Brands",
+    "category": "WooCommerce",
+    "status": "stale",
+    "status_reason": "Last updated May 5, 2021 (5.6 years ago), over 2 years without an update; tested only up to WordPress 5.7.22.",
+    "last_updated": "2021-05-05",
+    "active_installs": 400,
+    "wp_org_url": "https://wordpress.org/plugins/ultimate-woocommerce-brands/",
+    "summary": "Added product brands to WooCommerce with brand pages and filters. Switch because it has not been updated in over 2 years and may not be compatible or secure on current WordPress.",
+    "replacements": [
+      {
+        "slug": "perfect-woocommerce-brands",
+        "name": "Perfect Brands for WooCommerce",
+        "active_installs": 40000,
+        "last_updated": "2026-12-20",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 414,
+        "wp_org_url": "https://wordpress.org/plugins/perfect-woocommerce-brands/",
+        "note": "Perfect Brands adds brands, brand pages, logos and widgets to WooCommerce."
+      },
+      {
+        "slug": "yith-woocommerce-brands-add-on",
+        "name": "YITH WooCommerce Brands Add-On",
+        "active_installs": 8000,
+        "last_updated": "2026-12-01",
+        "tested_up_to": "7.2",
+        "rating": 4.0,
+        "num_ratings": 7,
+        "wp_org_url": "https://wordpress.org/plugins/yith-woocommerce-brands-add-on/",
+        "note": "YITH Brands adds brand taxonomies, logos and brand filtering."
+      }
+    ]
+  },
+  {
+    "slug": "woo-product-slider-and-carousel-with-category",
+    "name": "Product Slider and Carousel with Category for WooCommerce",
+    "category": "WooCommerce",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Apr 7, 2026 (reason: Security Issue, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-04-07",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/woo-product-slider-and-carousel-with-category/",
+    "summary": "Displayed WooCommerce products in sliders and carousels, optionally filtered by category. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "woocommerce",
+        "name": "WooCommerce",
+        "active_installs": 7000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.5,
+        "num_ratings": 4838,
+        "wp_org_url": "https://wordpress.org/plugins/woocommerce/",
+        "note": "WooCommerce itself now ships product collection and product category blocks that show product grids."
+      },
+      {
+        "slug": "essential-addons-for-elementor-lite",
+        "name": "Essential Addons for Elementor – Popular Elementor Templates & Widgets",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.9,
+        "num_ratings": 4135,
+        "wp_org_url": "https://wordpress.org/plugins/essential-addons-for-elementor-lite/",
+        "note": "Essential Addons includes WooCommerce product grid and carousel widgets for Elementor sites."
+      }
+    ]
+  },
+  {
+    "slug": "visual-form-builder",
+    "name": "Visual Form Builder",
+    "category": "Forms",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Oct 5, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-10-05",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/visual-form-builder/",
+    "summary": "A drag-and-drop form builder for contact and custom forms with stored entries. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "wpforms-lite",
+        "name": "WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More",
+        "active_installs": 5000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 14407,
+        "wp_org_url": "https://wordpress.org/plugins/wpforms-lite/",
+        "note": "WPForms Lite is a beginner-friendly drag-and-drop form builder."
+      },
+      {
+        "slug": "contact-form-7",
+        "name": "Contact Form 7",
+        "active_installs": 10000000,
+        "last_updated": "2026-11-23",
+        "tested_up_to": "7.2",
+        "rating": 4.0,
+        "num_ratings": 2194,
+        "wp_org_url": "https://wordpress.org/plugins/contact-form-7/",
+        "note": "Contact Form 7 is a free, widely used and actively maintained form plugin."
+      }
+    ]
+  },
+  {
+    "slug": "contact-form-builder",
+    "name": "WDContactFormBuilder",
+    "category": "Forms",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Oct 23, 2023 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2023-10-23",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/contact-form-builder/",
+    "summary": "WDContactFormBuilder built contact forms with a drag-and-drop interface. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "ninja-forms",
+        "name": "Ninja Forms – Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder",
+        "active_installs": 500000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.4,
+        "num_ratings": 1400,
+        "wp_org_url": "https://wordpress.org/plugins/ninja-forms/",
+        "note": "Ninja Forms offers a drag-and-drop builder with many free fields."
+      },
+      {
+        "slug": "form-maker",
+        "name": "Form Maker by 10Web – Mobile-Friendly Drag & Drop Contact Form Builder",
+        "active_installs": 30000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.0.9",
+        "rating": 4.5,
+        "num_ratings": 778,
+        "wp_org_url": "https://wordpress.org/plugins/form-maker/",
+        "note": "Form Maker by 10Web is a drag-and-drop builder for contact and custom forms."
+      }
+    ]
+  },
+  {
+    "slug": "contact-form-maker",
+    "name": "Contact Form by WD – responsive drag & drop contact form builder tool",
+    "category": "Forms",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Jun 15, 2023 (reason: Author Request, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2023-06-15",
+    "closure_reason": "author-request",
+    "wp_org_url": "https://wordpress.org/plugins/contact-form-maker/",
+    "summary": "Contact Form by WD was a responsive drag-and-drop contact form builder. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "form-maker",
+        "name": "Form Maker by 10Web – Mobile-Friendly Drag & Drop Contact Form Builder",
+        "active_installs": 30000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.0.9",
+        "rating": 4.5,
+        "num_ratings": 778,
+        "wp_org_url": "https://wordpress.org/plugins/form-maker/",
+        "note": "Form Maker by 10Web is from the same developer family and is actively maintained."
+      },
+      {
+        "slug": "wpforms-lite",
+        "name": "WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More",
+        "active_installs": 5000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 14407,
+        "wp_org_url": "https://wordpress.org/plugins/wpforms-lite/",
+        "note": "WPForms Lite builds contact forms quickly with templates."
+      }
+    ]
+  },
+  {
+    "slug": "caldera-forms",
+    "name": "Caldera Forms – More Than Contact Forms",
+    "category": "Forms",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Apr 5, 2022 (reason: Author Request, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2022-04-05",
+    "closure_reason": "author-request",
+    "wp_org_url": "https://wordpress.org/plugins/caldera-forms/",
+    "summary": "A drag-and-drop form builder with conditional logic, calculations and entries. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "formidable",
+        "name": "Formidable Forms – Contact Form, Survey, Quiz, Payment, Calculator Form & Custom Form Builder",
+        "active_installs": 300000,
+        "last_updated": "2026-12-10",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 1395,
+        "wp_org_url": "https://wordpress.org/plugins/formidable/",
+        "note": "Formidable Forms handles advanced forms, calculations and conditional logic."
+      },
+      {
+        "slug": "ninja-forms",
+        "name": "Ninja Forms – Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder",
+        "active_installs": 500000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.4,
+        "num_ratings": 1400,
+        "wp_org_url": "https://wordpress.org/plugins/ninja-forms/",
+        "note": "Ninja Forms is a flexible drag-and-drop form builder."
+      }
+    ]
+  },
+  {
+    "slug": "contact-form-7-datepicker",
+    "name": "Contact Form 7 Datepicker",
+    "category": "Forms",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Apr 1, 2020 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2020-04-01",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/contact-form-7-datepicker/",
+    "summary": "Added a date picker field to Contact Form 7 forms. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "contact-form-7",
+        "name": "Contact Form 7",
+        "active_installs": 10000000,
+        "last_updated": "2026-11-23",
+        "tested_up_to": "7.2",
+        "rating": 4.0,
+        "num_ratings": 2194,
+        "wp_org_url": "https://wordpress.org/plugins/contact-form-7/",
+        "note": "Contact Form 7 now includes a native date field, so no add-on is needed."
+      },
+      {
+        "slug": "wpforms-lite",
+        "name": "WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More",
+        "active_installs": 5000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 14407,
+        "wp_org_url": "https://wordpress.org/plugins/wpforms-lite/",
+        "note": "WPForms Lite includes date/time fields in its form builder."
+      }
+    ]
+  },
+  {
+    "slug": "contact-form-7-newsletter",
+    "name": "Contact Form 7 Newsletter",
+    "category": "Forms",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Mar 7, 2024 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2024-03-07",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/contact-form-7-newsletter/",
+    "summary": "Added a newsletter subscription option to Contact Form 7 forms. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "contact-form-7-mailchimp-extension",
+        "name": "Connect Contact Form 7 to Mailchimp, Brevo, MailerLite, Klaviyo, GetResponse, EmailOctopus, Campaign Monitor & Moosend",
+        "active_installs": 40000,
+        "last_updated": "2026-12-19",
+        "tested_up_to": "7.2",
+        "rating": 4.3,
+        "num_ratings": 190,
+        "wp_org_url": "https://wordpress.org/plugins/contact-form-7-mailchimp-extension/",
+        "note": "Connects Contact Form 7 to Mailchimp, Brevo, MailerLite and other newsletter services."
+      },
+      {
+        "slug": "mailchimp-for-wp",
+        "name": "MC4WP: Mailchimp for WordPress",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-16",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 1499,
+        "wp_org_url": "https://wordpress.org/plugins/mailchimp-for-wp/",
+        "note": "MC4WP adds Mailchimp signup forms and integrates with Contact Form 7."
+      }
+    ]
+  },
+  {
+    "slug": "contact-form-7-signature-addon",
+    "name": "Contact Form 7 Signature Addon",
+    "category": "Forms",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Oct 6, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-10-06",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/contact-form-7-signature-addon/",
+    "summary": "Added a signature pad field to Contact Form 7 forms. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "formidable",
+        "name": "Formidable Forms – Contact Form, Survey, Quiz, Payment, Calculator Form & Custom Form Builder",
+        "active_installs": 300000,
+        "last_updated": "2026-12-10",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 1395,
+        "wp_org_url": "https://wordpress.org/plugins/formidable/",
+        "note": "Formidable Forms supports signature fields in its form builder (check which fields are free)."
+      },
+      {
+        "slug": "wpforms-lite",
+        "name": "WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More",
+        "active_installs": 5000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 14407,
+        "wp_org_url": "https://wordpress.org/plugins/wpforms-lite/",
+        "note": "WPForms is a maintained form builder; signature fields are offered in its paid plans."
+      }
+    ]
+  },
+  {
+    "slug": "contact-form-7-to-database-extension",
+    "name": "Contact Form DB",
+    "category": "Forms",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Nov 28, 2017 (reason: Unknown).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2017-11-28",
+    "closure_reason": "unknown",
+    "wp_org_url": "https://wordpress.org/plugins/contact-form-7-to-database-extension/",
+    "summary": "Saved Contact Form 7 submissions to the database so they could be viewed and exported. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "flamingo",
+        "name": "Flamingo",
+        "active_installs": 800000,
+        "last_updated": "2026-12-15",
+        "tested_up_to": "7.2",
+        "rating": 4.2,
+        "num_ratings": 121,
+        "wp_org_url": "https://wordpress.org/plugins/flamingo/",
+        "note": "Flamingo is the official Contact Form 7 companion that stores incoming messages."
+      },
+      {
+        "slug": "contact-form-7-honeypot",
+        "name": "CF7 Apps – Addons for Contact Form 7 (Honeypot, Database, Redirection, Webhook, Conditional Fields, Multi-step etc.)",
+        "active_installs": 300000,
+        "last_updated": "2026-12-11",
+        "tested_up_to": "7.2",
+        "rating": 3.8,
+        "num_ratings": 135,
+        "wp_org_url": "https://wordpress.org/plugins/contact-form-7-honeypot/",
+        "note": "CF7 Apps bundles database storage and spam protection add-ons for Contact Form 7."
+      }
+    ]
+  },
+  {
+    "slug": "si-contact-form",
+    "name": "Fast Secure Contact Form",
+    "category": "Forms",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Mar 7, 2019 (reason: Guideline Violation, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2019-03-07",
+    "closure_reason": "guideline-violation",
+    "wp_org_url": "https://wordpress.org/plugins/si-contact-form/",
+    "summary": "Fast Secure Contact Form created contact forms with CAPTCHA spam protection. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "contact-form-7",
+        "name": "Contact Form 7",
+        "active_installs": 10000000,
+        "last_updated": "2026-11-23",
+        "tested_up_to": "7.2",
+        "rating": 4.0,
+        "num_ratings": 2194,
+        "wp_org_url": "https://wordpress.org/plugins/contact-form-7/",
+        "note": "Contact Form 7 is free, simple and actively maintained."
+      },
+      {
+        "slug": "contact-form-plugin",
+        "name": "Contact Form by BestWebSoft – Advanced WP Contact Form Builder for WordPress",
+        "active_installs": 30000,
+        "last_updated": "2026-11-30",
+        "tested_up_to": "7.1.5",
+        "rating": 4.0,
+        "num_ratings": 292,
+        "wp_org_url": "https://wordpress.org/plugins/contact-form-plugin/",
+        "note": "Contact Form by BestWebSoft builds contact forms with CAPTCHA protection."
+      }
+    ]
+  },
+  {
+    "slug": "bj-lazy-load",
+    "name": "BJ Lazy Load",
+    "category": "Speed",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on May 4, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-05-04",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/bj-lazy-load/",
+    "summary": "Lazy loaded images and iframes so they only loaded when scrolled into view. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "rocket-lazy-load",
+        "name": "LazyLoad Plugin – Lazy Load Images, Videos, and Iframes",
+        "active_installs": 100000,
+        "last_updated": "2026-12-04",
+        "tested_up_to": "7.2",
+        "rating": 4.2,
+        "num_ratings": 139,
+        "wp_org_url": "https://wordpress.org/plugins/rocket-lazy-load/",
+        "note": "LazyLoad by WP Rocket lazy loads images, iframes and videos with a small script."
+      },
+      {
+        "slug": "a3-lazy-load",
+        "name": "a3 Lazy Load",
+        "active_installs": 80000,
+        "last_updated": "2026-12-18",
+        "tested_up_to": "7.2",
+        "rating": 4.3,
+        "num_ratings": 148,
+        "wp_org_url": "https://wordpress.org/plugins/a3-lazy-load/",
+        "note": "a3 Lazy Load lazy loads images and videos and is actively maintained."
+      }
+    ]
+  },
+  {
+    "slug": "lazy-load",
+    "name": "Lazy Load",
+    "category": "Speed",
+    "status": "stale",
+    "status_reason": "Last updated Nov 22, 2018 (8.1 years ago), over 2 years without an update; tested only up to WordPress 5.0.32.",
+    "last_updated": "2018-11-22",
+    "active_installs": 10000,
+    "wp_org_url": "https://wordpress.org/plugins/lazy-load/",
+    "summary": "Lazy Load, originally by the WordPress.com team, deferred loading images until they were visible. Switch because it has not been updated in over 2 years and may not be compatible or secure on current WordPress.",
+    "replacements": [
+      {
+        "slug": "rocket-lazy-load",
+        "name": "LazyLoad Plugin – Lazy Load Images, Videos, and Iframes",
+        "active_installs": 100000,
+        "last_updated": "2026-12-04",
+        "tested_up_to": "7.2",
+        "rating": 4.2,
+        "num_ratings": 139,
+        "wp_org_url": "https://wordpress.org/plugins/rocket-lazy-load/",
+        "note": "A maintained lazy-load plugin that covers images, videos and iframes."
+      },
+      {
+        "slug": "wp-smushit",
+        "name": "Smush – Image Optimization, Compression, Lazy Load, WebP & CDN",
+        "active_installs": 900000,
+        "last_updated": "2026-12-09",
+        "tested_up_to": "7.1.5",
+        "rating": 4.8,
+        "num_ratings": 6054,
+        "wp_org_url": "https://wordpress.org/plugins/wp-smushit/",
+        "note": "Smush optimises images and includes lazy loading."
+      }
+    ]
+  },
+  {
+    "slug": "wp-clean-up",
+    "name": "WP Clean Up",
+    "category": "Speed",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Jul 27, 2023 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2023-07-27",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/wp-clean-up/",
+    "summary": "Cleaned the WordPress database of revisions, drafts, spam comments and unused data. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "wp-optimize",
+        "name": "WP-Optimize – Cache, Compress images, Minify & Clean database to boost page speed & performance",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-03",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 2619,
+        "wp_org_url": "https://wordpress.org/plugins/wp-optimize/",
+        "note": "WP-Optimize cleans the database and adds caching and image compression."
+      },
+      {
+        "slug": "wp-sweep",
+        "name": "WP-Sweep",
+        "active_installs": 100000,
+        "last_updated": "2026-08-24",
+        "tested_up_to": "7.1.5",
+        "rating": 4.7,
+        "num_ratings": 138,
+        "wp_org_url": "https://wordpress.org/plugins/wp-sweep/",
+        "note": "WP-Sweep safely removes unused and duplicated data from the database."
+      }
+    ]
+  },
+  {
+    "slug": "wp-file-cache",
+    "name": "WP File Cache",
+    "category": "Speed",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Jul 9, 2024 (reason: Guideline Violation).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2024-07-09",
+    "closure_reason": "guideline-violation",
+    "wp_org_url": "https://wordpress.org/plugins/wp-file-cache/",
+    "summary": "Cached database queries and pages to files to speed up page loads. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "wp-super-cache",
+        "name": "WP Super Cache",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-09",
+        "tested_up_to": "7.2",
+        "rating": 4.3,
+        "num_ratings": 1345,
+        "wp_org_url": "https://wordpress.org/plugins/wp-super-cache/",
+        "note": "WP Super Cache generates static HTML files and is maintained by Automattic."
+      },
+      {
+        "slug": "cache-enabler",
+        "name": "Cache Enabler",
+        "active_installs": 100000,
+        "last_updated": "2026-09-27",
+        "tested_up_to": "7.1.5",
+        "rating": 4.3,
+        "num_ratings": 139,
+        "wp_org_url": "https://wordpress.org/plugins/cache-enabler/",
+        "note": "Cache Enabler is a lightweight cache plugin from KeyCDN."
+      }
+    ]
+  },
+  {
+    "slug": "quick-cache",
+    "name": "Quick Cache (Speed Without Compromise)",
+    "category": "Speed",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Nov 28, 2017 (reason: Unknown).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2017-11-28",
+    "closure_reason": "unknown",
+    "wp_org_url": "https://wordpress.org/plugins/quick-cache/",
+    "summary": "Quick Cache (Speed Without Compromise) cached pages to reduce server load. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "wp-fastest-cache",
+        "name": "WP Fastest Cache – WordPress Cache Plugin",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-09",
+        "tested_up_to": "7.2",
+        "rating": 4.9,
+        "num_ratings": 4237,
+        "wp_org_url": "https://wordpress.org/plugins/wp-fastest-cache/",
+        "note": "WP Fastest Cache is a simple, popular page caching plugin."
+      },
+      {
+        "slug": "w3-total-cache",
+        "name": "W3 Total Cache",
+        "active_installs": 800000,
+        "last_updated": "2026-11-26",
+        "tested_up_to": "7.2",
+        "rating": 4.4,
+        "num_ratings": 5421,
+        "wp_org_url": "https://wordpress.org/plugins/w3-total-cache/",
+        "note": "W3 Total Cache offers page, object and browser caching."
+      }
+    ]
+  },
+  {
+    "slug": "db-cache-reloaded-fix",
+    "name": "DB Cache Reloaded Fix",
+    "category": "Speed",
+    "status": "stale",
+    "status_reason": "Last updated Nov 28, 2017 (9.1 years ago), over 2 years without an update; tested only up to WordPress 3.4.2.",
+    "last_updated": "2017-11-28",
+    "active_installs": 2000,
+    "wp_org_url": "https://wordpress.org/plugins/db-cache-reloaded-fix/",
+    "summary": "Cached database queries to reduce database load. Switch because it has not been updated in over 2 years and may not be compatible or secure on current WordPress.",
+    "replacements": [
+      {
+        "slug": "w3-total-cache",
+        "name": "W3 Total Cache",
+        "active_installs": 800000,
+        "last_updated": "2026-11-26",
+        "tested_up_to": "7.2",
+        "rating": 4.4,
+        "num_ratings": 5421,
+        "wp_org_url": "https://wordpress.org/plugins/w3-total-cache/",
+        "note": "W3 Total Cache includes database/object caching options."
+      },
+      {
+        "slug": "litespeed-cache",
+        "name": "LiteSpeed Cache",
+        "active_installs": 7000000,
+        "last_updated": "2026-12-10",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 2787,
+        "wp_org_url": "https://wordpress.org/plugins/litespeed-cache/",
+        "note": "LiteSpeed Cache offers object caching and page optimisation."
+      }
+    ]
+  },
+  {
+    "slug": "p3-profiler",
+    "name": "P3 (Plugin Performance Profiler)",
+    "category": "Speed",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Oct 13, 2022 (reason: Author Request, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2022-10-13",
+    "closure_reason": "author-request",
+    "wp_org_url": "https://wordpress.org/plugins/p3-profiler/",
+    "summary": "P3 (Plugin Performance Profiler) measured how much load each plugin added to page generation. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "query-monitor",
+        "name": "Query Monitor",
+        "active_installs": 200000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 4.9,
+        "num_ratings": 471,
+        "wp_org_url": "https://wordpress.org/plugins/query-monitor/",
+        "note": "Query Monitor shows database queries, hooks and slow components per plugin for debugging performance."
+      },
+      {
+        "slug": "wp-optimize",
+        "name": "WP-Optimize – Cache, Compress images, Minify & Clean database to boost page speed & performance",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-03",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 2619,
+        "wp_org_url": "https://wordpress.org/plugins/wp-optimize/",
+        "note": "WP-Optimize helps improve performance with caching, minification and database cleanup."
+      }
+    ]
+  },
+  {
+    "slug": "backup-scheduler",
+    "name": "Backup Scheduler",
+    "category": "Backups",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Sep 19, 2022 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2022-09-19",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/backup-scheduler/",
+    "summary": "Scheduled automatic backups of WordPress files and the database. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "updraftplus",
+        "name": "UpdraftPlus: WP Backup & Migration Plugin",
+        "active_installs": 4000000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 8782,
+        "wp_org_url": "https://wordpress.org/plugins/updraftplus/",
+        "note": "UpdraftPlus schedules backups of files and database to cloud storage."
+      },
+      {
+        "slug": "backwpup",
+        "name": "BackWPup – WordPress Backup & Restore Plugin",
+        "active_installs": 400000,
+        "last_updated": "2026-11-30",
+        "tested_up_to": "7.2",
+        "rating": 4.0,
+        "num_ratings": 1323,
+        "wp_org_url": "https://wordpress.org/plugins/backwpup/",
+        "note": "BackWPup schedules complete backups to Dropbox, S3, FTP and more."
+      }
+    ]
+  },
+  {
+    "slug": "wordpress-backup-to-dropbox",
+    "name": "WordPress Backup to Dropbox",
+    "category": "Backups",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Feb 7, 2018 (reason: Guideline Violation).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2018-02-07",
+    "closure_reason": "guideline-violation",
+    "wp_org_url": "https://wordpress.org/plugins/wordpress-backup-to-dropbox/",
+    "summary": "Backed up WordPress files and database to Dropbox on a schedule. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "updraftplus",
+        "name": "UpdraftPlus: WP Backup & Migration Plugin",
+        "active_installs": 4000000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 8782,
+        "wp_org_url": "https://wordpress.org/plugins/updraftplus/",
+        "note": "UpdraftPlus supports scheduled backups to Dropbox and other cloud storage."
+      },
+      {
+        "slug": "backwpup",
+        "name": "BackWPup – WordPress Backup & Restore Plugin",
+        "active_installs": 400000,
+        "last_updated": "2026-11-30",
+        "tested_up_to": "7.2",
+        "rating": 4.0,
+        "num_ratings": 1323,
+        "wp_org_url": "https://wordpress.org/plugins/backwpup/",
+        "note": "BackWPup can send scheduled backups to Dropbox."
+      }
+    ]
+  },
+  {
+    "slug": "backup-guard",
+    "name": "Backup Guard",
+    "category": "Backups",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Nov 23, 2015 (reason: Unknown).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2015-11-23",
+    "closure_reason": "unknown",
+    "wp_org_url": "https://wordpress.org/plugins/backup-guard/",
+    "summary": "Backed up and restored WordPress files and databases. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "duplicator",
+        "name": "Duplicator – Backups & Migration Plugin – Cloud Backups, Scheduled Backups, & More",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.1.5",
+        "rating": 4.9,
+        "num_ratings": 4940,
+        "wp_org_url": "https://wordpress.org/plugins/duplicator/",
+        "note": "Duplicator creates backup packages and handles migrations."
+      },
+      {
+        "slug": "wpvivid-backuprestore",
+        "name": "WPvivid — Backup, Migration & Staging",
+        "active_installs": 900000,
+        "last_updated": "2026-11-09",
+        "tested_up_to": "7.1.5",
+        "rating": 4.9,
+        "num_ratings": 1586,
+        "wp_org_url": "https://wordpress.org/plugins/wpvivid-backuprestore/",
+        "note": "WPvivid backs up, restores and migrates sites, including to remote storage."
+      }
+    ]
+  },
+  {
+    "slug": "norvis-backup",
+    "name": "Norvis Backup",
+    "category": "Backups",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Sep 1, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-09-01",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/norvis-backup/",
+    "summary": "A backup and restore plugin for WordPress sites. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "updraftplus",
+        "name": "UpdraftPlus: WP Backup & Migration Plugin",
+        "active_installs": 4000000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 8782,
+        "wp_org_url": "https://wordpress.org/plugins/updraftplus/",
+        "note": "UpdraftPlus is the most installed backup plugin and is actively maintained."
+      },
+      {
+        "slug": "all-in-one-wp-migration",
+        "name": "All-in-One WP Migration and Backup",
+        "active_installs": 5000000,
+        "last_updated": "2026-11-26",
+        "tested_up_to": "7.2",
+        "rating": 4.5,
+        "num_ratings": 7685,
+        "wp_org_url": "https://wordpress.org/plugins/all-in-one-wp-migration/",
+        "note": "All-in-One WP Migration exports and imports whole sites."
+      }
+    ]
+  },
+  {
+    "slug": "safesnap",
+    "name": "SafeSnap – Verified WordPress Backups & Restore",
+    "category": "Backups",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Sep 1, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-09-01",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/safesnap/",
+    "summary": "SafeSnap offered verified WordPress backups and restores. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "wpvivid-backuprestore",
+        "name": "WPvivid — Backup, Migration & Staging",
+        "active_installs": 900000,
+        "last_updated": "2026-11-09",
+        "tested_up_to": "7.1.5",
+        "rating": 4.9,
+        "num_ratings": 1586,
+        "wp_org_url": "https://wordpress.org/plugins/wpvivid-backuprestore/",
+        "note": "WPvivid provides backups, restores and staging."
+      },
+      {
+        "slug": "wp-staging",
+        "name": "WP STAGING – Backups & Restore, Migration & Clone Plugin – Cloud Backups, Scheduled Backups",
+        "active_installs": 100000,
+        "last_updated": "2026-12-09",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 2472,
+        "wp_org_url": "https://wordpress.org/plugins/wp-staging/",
+        "note": "WP STAGING creates backups, clones and staging sites."
+      }
+    ]
+  },
+  {
+    "slug": "kingcomposer",
+    "name": "Page Builder: KingComposer – Free Drag and Drop page builder by King-Theme",
+    "category": "Page Builders & UI",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Feb 2, 2022 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2022-02-02",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/kingcomposer/",
+    "summary": "KingComposer was a free drag-and-drop page builder. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "elementor",
+        "name": "Elementor Agent Ready Website Builder",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 4.5,
+        "num_ratings": 7339,
+        "wp_org_url": "https://wordpress.org/plugins/elementor/",
+        "note": "Elementor is the most popular drag-and-drop page builder."
+      },
+      {
+        "slug": "beaver-builder-lite-version",
+        "name": "Beaver Builder Page Builder – Drag and Drop Website Builder",
+        "active_installs": 100000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 394,
+        "wp_org_url": "https://wordpress.org/plugins/beaver-builder-lite-version/",
+        "note": "Beaver Builder Lite is a stable drag-and-drop page builder."
+      }
+    ]
+  },
+  {
+    "slug": "page-builder-sandwich",
+    "name": "Page Builder Sandwich – Visual Editor, Blocks & Site Design",
+    "category": "Page Builders & UI",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Mar 1, 2024 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2024-03-01",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/page-builder-sandwich/",
+    "summary": "A front-end visual editor and page builder that edited pages directly on the site. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "elementor",
+        "name": "Elementor Agent Ready Website Builder",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 4.5,
+        "num_ratings": 7339,
+        "wp_org_url": "https://wordpress.org/plugins/elementor/",
+        "note": "Elementor offers live front-end visual editing."
+      },
+      {
+        "slug": "siteorigin-panels",
+        "name": "Page Builder by SiteOrigin",
+        "active_installs": 400000,
+        "last_updated": "2026-11-30",
+        "tested_up_to": "7.1.5",
+        "rating": 4.8,
+        "num_ratings": 1005,
+        "wp_org_url": "https://wordpress.org/plugins/siteorigin-panels/",
+        "note": "SiteOrigin's Page Builder builds responsive layouts and works with widgets."
+      }
+    ]
+  },
+  {
+    "slug": "nimble-builder",
+    "name": "Nimble Page Builder",
+    "category": "Page Builders & UI",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Sep 8, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-09-08",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/nimble-builder/",
+    "summary": "Nimble Builder was a lightweight front-end page builder and customiser tool. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "siteorigin-panels",
+        "name": "Page Builder by SiteOrigin",
+        "active_installs": 400000,
+        "last_updated": "2026-11-30",
+        "tested_up_to": "7.1.5",
+        "rating": 4.8,
+        "num_ratings": 1005,
+        "wp_org_url": "https://wordpress.org/plugins/siteorigin-panels/",
+        "note": "Page Builder by SiteOrigin is lightweight and actively maintained."
+      },
+      {
+        "slug": "generateblocks",
+        "name": "GenerateBlocks",
+        "active_installs": 200000,
+        "last_updated": "2026-12-16",
+        "tested_up_to": "7.2",
+        "rating": 4.9,
+        "num_ratings": 123,
+        "wp_org_url": "https://wordpress.org/plugins/generateblocks/",
+        "note": "GenerateBlocks builds lightweight layouts inside the block editor."
+      }
+    ]
+  },
+  {
+    "slug": "codeless-page-builder",
+    "name": "Codeless Page Builder",
+    "category": "Page Builders & UI",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Jul 9, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-07-09",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/codeless-page-builder/",
+    "summary": "A drag-and-drop page builder from the Codeless theme developers. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "elementor",
+        "name": "Elementor Agent Ready Website Builder",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 4.5,
+        "num_ratings": 7339,
+        "wp_org_url": "https://wordpress.org/plugins/elementor/",
+        "note": "Elementor is a maintained drag-and-drop builder with a large widget library."
+      },
+      {
+        "slug": "beaver-builder-lite-version",
+        "name": "Beaver Builder Page Builder – Drag and Drop Website Builder",
+        "active_installs": 100000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 394,
+        "wp_org_url": "https://wordpress.org/plugins/beaver-builder-lite-version/",
+        "note": "Beaver Builder Lite offers reliable drag-and-drop layouts."
+      }
+    ]
+  },
+  {
+    "slug": "addons-for-elementor",
+    "name": "Livemesh Addons by Elementor",
+    "category": "Page Builders & UI",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Apr 14, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-04-14",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/addons-for-elementor/",
+    "summary": "Livemesh Addons for Elementor added extra widgets such as grids, carousels and posts. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "essential-addons-for-elementor-lite",
+        "name": "Essential Addons for Elementor – Popular Elementor Templates & Widgets",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.9,
+        "num_ratings": 4135,
+        "wp_org_url": "https://wordpress.org/plugins/essential-addons-for-elementor-lite/",
+        "note": "Essential Addons adds a large set of Elementor widgets and is actively maintained."
+      },
+      {
+        "slug": "royal-elementor-addons",
+        "name": "Royal Addons for Elementor – Addons and Templates Kit for Elementor",
+        "active_installs": 600000,
+        "last_updated": "2026-12-19",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 613,
+        "wp_org_url": "https://wordpress.org/plugins/royal-elementor-addons/",
+        "note": "Royal Addons adds widgets and template kits for Elementor."
+      }
+    ]
+  },
+  {
+    "slug": "addons-for-visual-composer",
+    "name": "WPBakery Page Builder Addons by Livemesh",
+    "category": "Page Builders & UI",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on May 20, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-05-20",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/addons-for-visual-composer/",
+    "summary": "Livemesh Addons for WPBakery Page Builder added extra content elements. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "elementor",
+        "name": "Elementor Agent Ready Website Builder",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 4.5,
+        "num_ratings": 7339,
+        "wp_org_url": "https://wordpress.org/plugins/elementor/",
+        "note": "Elementor is a maintained builder with many built-in widgets."
+      },
+      {
+        "slug": "kadence-blocks",
+        "name": "Kadence Blocks — Page Builder Toolkit for Gutenberg Editor",
+        "active_installs": 600000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 339,
+        "wp_org_url": "https://wordpress.org/plugins/kadence-blocks/",
+        "note": "Kadence Blocks adds advanced layout blocks to the block editor."
+      }
+    ]
+  },
+  {
+    "slug": "livemesh-siteorigin-widgets",
+    "name": "Livemesh SiteOrigin Widgets",
+    "category": "Page Builders & UI",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on May 18, 2026 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-05-18",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/livemesh-siteorigin-widgets/",
+    "summary": "Livemesh SiteOrigin Widgets added extra widgets for Page Builder by SiteOrigin. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "siteorigin-panels",
+        "name": "Page Builder by SiteOrigin",
+        "active_installs": 400000,
+        "last_updated": "2026-11-30",
+        "tested_up_to": "7.1.5",
+        "rating": 4.8,
+        "num_ratings": 1005,
+        "wp_org_url": "https://wordpress.org/plugins/siteorigin-panels/",
+        "note": "Page Builder by SiteOrigin includes its own widget bundle for layouts and is actively maintained."
+      },
+      {
+        "slug": "so-widgets-bundle",
+        "name": "SiteOrigin Widgets Bundle",
+        "active_installs": 400000,
+        "last_updated": "2026-12-10",
+        "tested_up_to": "7.1.5",
+        "rating": 4.9,
+        "num_ratings": 134,
+        "wp_org_url": "https://wordpress.org/plugins/so-widgets-bundle/",
+        "note": "SiteOrigin Widgets Bundle adds extra layout and content widgets that work with Page Builder by SiteOrigin."
+      }
+    ]
+  },
+  {
+    "slug": "motopress-content-editor",
+    "name": "MotoPress Content Editor Lite",
+    "category": "Page Builders & UI",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Sep 14, 2015 (reason: Unknown, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2015-09-14",
+    "closure_reason": "unknown",
+    "wp_org_url": "https://wordpress.org/plugins/motopress-content-editor/",
+    "summary": "MotoPress Content Editor Lite was a drag-and-drop content editor. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "elementor",
+        "name": "Elementor Agent Ready Website Builder",
+        "active_installs": 10000000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 4.5,
+        "num_ratings": 7339,
+        "wp_org_url": "https://wordpress.org/plugins/elementor/",
+        "note": "Elementor provides drag-and-drop content building with live preview."
+      },
+      {
+        "slug": "ultimate-addons-for-gutenberg",
+        "name": "Spectra Legacy – Gutenberg Blocks",
+        "active_installs": 1000000,
+        "last_updated": "2026-12-11",
+        "tested_up_to": "7.2",
+        "rating": 4.7,
+        "num_ratings": 1875,
+        "wp_org_url": "https://wordpress.org/plugins/ultimate-addons-for-gutenberg/",
+        "note": "Spectra Legacy adds content blocks and layouts to the block editor."
+      }
+    ]
+  },
+  {
+    "slug": "velvet-blues-update-urls",
+    "name": "Velvet Blues Update URLs",
+    "category": "Utilities",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on May 3, 2024 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2024-05-03",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/velvet-blues-update-urls/",
+    "summary": "Updated URLs in the database, for example after moving a site to a new domain. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "better-search-replace",
+        "name": "Better Search Replace",
+        "active_installs": 1000000,
+        "last_updated": "2026-08-25",
+        "tested_up_to": "7.1.5",
+        "rating": 4.3,
+        "num_ratings": 546,
+        "wp_org_url": "https://wordpress.org/plugins/better-search-replace/",
+        "note": "Better Search Replace updates URLs and text across the database, including serialised data."
+      },
+      {
+        "slug": "search-regex",
+        "name": "Search Regex",
+        "active_installs": 100000,
+        "last_updated": "2026-10-06",
+        "tested_up_to": "7.1.5",
+        "rating": 4.7,
+        "num_ratings": 101,
+        "wp_org_url": "https://wordpress.org/plugins/search-regex/",
+        "note": "Search Regex finds and replaces content across posts and other data."
+      }
+    ]
+  },
+  {
+    "slug": "easy-table",
+    "name": "Easy Table",
+    "category": "Utilities",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on May 8, 2019 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2019-05-08",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/easy-table/",
+    "summary": "Created and displayed tables in posts and pages. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "tablepress",
+        "name": "TablePress – Tables in WordPress made easy",
+        "active_installs": 600000,
+        "last_updated": "2026-12-08",
+        "tested_up_to": "7.2",
+        "rating": 5.0,
+        "num_ratings": 4626,
+        "wp_org_url": "https://wordpress.org/plugins/tablepress/",
+        "note": "TablePress is the most popular table plugin and is actively maintained."
+      },
+      {
+        "slug": "shortcodes-ultimate",
+        "name": "Shortcodes Ultimate – Content Elements",
+        "active_installs": 400000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.9,
+        "num_ratings": 5925,
+        "wp_org_url": "https://wordpress.org/plugins/shortcodes-ultimate/",
+        "note": "Shortcodes Ultimate includes table and layout shortcodes among many content elements."
+      }
+    ]
+  },
+  {
+    "slug": "widget-logic",
+    "name": "Widget Logic",
+    "category": "Utilities",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Apr 14, 2026 (reason: Guideline Violation, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2026-04-14",
+    "closure_reason": "guideline-violation",
+    "wp_org_url": "https://wordpress.org/plugins/widget-logic/",
+    "summary": "Controlled on which pages widgets were displayed using conditional logic. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "widget-context",
+        "name": "Widget Context",
+        "active_installs": 30000,
+        "last_updated": "2026-10-09",
+        "tested_up_to": "7.1.5",
+        "rating": 4.5,
+        "num_ratings": 98,
+        "wp_org_url": "https://wordpress.org/plugins/widget-context/",
+        "note": "Widget Context shows or hides widgets based on pages, posts, URLs and more."
+      },
+      {
+        "slug": "content-aware-sidebars",
+        "name": "Content Aware Sidebars – Fastest Widget Area Plugin",
+        "active_installs": 30000,
+        "last_updated": "2026-10-23",
+        "tested_up_to": "7.1.5",
+        "rating": 4.9,
+        "num_ratings": 725,
+        "wp_org_url": "https://wordpress.org/plugins/content-aware-sidebars/",
+        "note": "Content Aware Sidebars controls where widget areas and widgets appear."
+      }
+    ]
+  },
+  {
+    "slug": "jetpack-widget-visibility",
+    "name": "JP Widget Visibility",
+    "category": "Utilities",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Apr 28, 2019 (reason: Guideline Violation).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2019-04-28",
+    "closure_reason": "guideline-violation",
+    "wp_org_url": "https://wordpress.org/plugins/jetpack-widget-visibility/",
+    "summary": "Hid or showed Jetpack widgets on selected pages. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "widget-context",
+        "name": "Widget Context",
+        "active_installs": 30000,
+        "last_updated": "2026-10-09",
+        "tested_up_to": "7.1.5",
+        "rating": 4.5,
+        "num_ratings": 98,
+        "wp_org_url": "https://wordpress.org/plugins/widget-context/",
+        "note": "Widget Context manages widget visibility with flexible conditions."
+      },
+      {
+        "slug": "jetpack",
+        "name": "Jetpack – AI Agents & MCP, Security, Backup & Analytics",
+        "active_installs": 3000000,
+        "last_updated": "2026-12-09",
+        "tested_up_to": "7.1.5",
+        "rating": 3.8,
+        "num_ratings": 2416,
+        "wp_org_url": "https://wordpress.org/plugins/jetpack/",
+        "note": "Current Jetpack versions include widget visibility controls."
+      }
+    ]
+  },
+  {
+    "slug": "amr-shortcode-any-widget",
+    "name": "amr shortcode any widget",
+    "category": "Utilities",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Jan 19, 2023 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2023-01-19",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/amr-shortcode-any-widget/",
+    "summary": "Displayed any widget inside posts or pages using a shortcode. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "shortcodes-ultimate",
+        "name": "Shortcodes Ultimate – Content Elements",
+        "active_installs": 400000,
+        "last_updated": "2026-12-14",
+        "tested_up_to": "7.2",
+        "rating": 4.9,
+        "num_ratings": 5925,
+        "wp_org_url": "https://wordpress.org/plugins/shortcodes-ultimate/",
+        "note": "Shortcodes Ultimate provides many content shortcodes for posts and pages."
+      },
+      {
+        "slug": "black-studio-tinymce-widget",
+        "name": "Black Studio TinyMCE Widget",
+        "active_installs": 200000,
+        "last_updated": "2026-12-06",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 191,
+        "wp_org_url": "https://wordpress.org/plugins/black-studio-tinymce-widget/",
+        "note": "Black Studio TinyMCE Widget adds rich text and media widgets."
+      }
+    ]
+  },
+  {
+    "slug": "google-analyticator",
+    "name": "Analyticator",
+    "category": "Utilities",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Mar 20, 2024 (reason: Guideline Violation).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2024-03-20",
+    "closure_reason": "guideline-violation",
+    "wp_org_url": "https://wordpress.org/plugins/google-analyticator/",
+    "summary": "Analyticator added Google Analytics tracking code to WordPress sites. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "google-analytics-for-wordpress",
+        "name": "MonsterInsights – Google Analytics Dashboard for WordPress (Website Stats Made Easy)",
+        "active_installs": 2000000,
+        "last_updated": "2026-12-09",
+        "tested_up_to": "7.1.5",
+        "rating": 4.5,
+        "num_ratings": 3163,
+        "wp_org_url": "https://wordpress.org/plugins/google-analytics-for-wordpress/",
+        "note": "MonsterInsights connects Google Analytics and shows reports in the dashboard."
+      },
+      {
+        "slug": "ga-google-analytics",
+        "name": "GA Google Analytics – Connect Google Analytics to WordPress",
+        "active_installs": 400000,
+        "last_updated": "2026-11-29",
+        "tested_up_to": "7.2",
+        "rating": 4.9,
+        "num_ratings": 159,
+        "wp_org_url": "https://wordpress.org/plugins/ga-google-analytics/",
+        "note": "GA Google Analytics adds Google Analytics tracking with a lightweight setup."
+      }
+    ]
+  },
+  {
+    "slug": "mashsharer",
+    "name": "MashShare – Social Media Share Buttons, Social Share Icons",
+    "category": "Utilities",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Aug 7, 2025 (reason: Author Request, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2025-08-07",
+    "closure_reason": "author-request",
+    "wp_org_url": "https://wordpress.org/plugins/mashsharer/",
+    "summary": "MashShare added social media share buttons and share counts to posts. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "add-to-any",
+        "name": "AddToAny Share Buttons",
+        "active_installs": 300000,
+        "last_updated": "2026-05-22",
+        "tested_up_to": "7.0.9",
+        "rating": 4.7,
+        "num_ratings": 1114,
+        "wp_org_url": "https://wordpress.org/plugins/add-to-any/",
+        "note": "AddToAny Share Buttons adds sharing buttons for many networks."
+      },
+      {
+        "slug": "simple-share-buttons-adder",
+        "name": "Simple Share Buttons Adder",
+        "active_installs": 30000,
+        "last_updated": "2026-11-30",
+        "tested_up_to": "7.2",
+        "rating": 4.3,
+        "num_ratings": 627,
+        "wp_org_url": "https://wordpress.org/plugins/simple-share-buttons-adder/",
+        "note": "Simple Share Buttons Adder adds customisable share buttons and share counts."
+      }
+    ]
+  },
+  {
+    "slug": "share-this",
+    "name": "ShareThis: Free Sharing Buttons and Tools",
+    "category": "Utilities",
+    "status": "closed",
+    "status_reason": "Closed on WordPress.org on Oct 15, 2018 (reason: Author Request, permanent closure).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2018-10-15",
+    "closure_reason": "author-request",
+    "wp_org_url": "https://wordpress.org/plugins/share-this/",
+    "summary": "ShareThis added free social sharing buttons and tools. Switch because it is closed on WordPress.org and no longer receives updates.",
+    "replacements": [
+      {
+        "slug": "add-to-any",
+        "name": "AddToAny Share Buttons",
+        "active_installs": 300000,
+        "last_updated": "2026-05-22",
+        "tested_up_to": "7.0.9",
+        "rating": 4.7,
+        "num_ratings": 1114,
+        "wp_org_url": "https://wordpress.org/plugins/add-to-any/",
+        "note": "AddToAny Share Buttons is widely used and actively maintained."
+      },
+      {
+        "slug": "simple-share-buttons-adder",
+        "name": "Simple Share Buttons Adder",
+        "active_installs": 30000,
+        "last_updated": "2026-11-30",
+        "tested_up_to": "7.2",
+        "rating": 4.3,
+        "num_ratings": 627,
+        "wp_org_url": "https://wordpress.org/plugins/simple-share-buttons-adder/",
+        "note": "Simple Share Buttons Adder adds customisable share buttons."
+      }
+    ]
+  },
+  {
+    "slug": "wordpress-23-related-posts-plugin",
+    "name": "WordPress Related Posts",
+    "category": "Utilities",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Mar 11, 2021 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2021-03-11",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/wordpress-23-related-posts-plugin/",
+    "summary": "WordPress Related Posts showed related posts below content. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "contextual-related-posts",
+        "name": "Contextual Related Posts",
+        "active_installs": 50000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 201,
+        "wp_org_url": "https://wordpress.org/plugins/contextual-related-posts/",
+        "note": "Contextual Related Posts shows related posts based on content relevance."
+      },
+      {
+        "slug": "related-posts-for-wp",
+        "name": "Related Posts for WordPress",
+        "active_installs": 10000,
+        "last_updated": "2026-10-20",
+        "tested_up_to": "7.1.5",
+        "rating": 4.6,
+        "num_ratings": 327,
+        "wp_org_url": "https://wordpress.org/plugins/related-posts-for-wp/",
+        "note": "Related Posts for WordPress shows related posts with thumbnails below your content."
+      }
+    ]
+  },
+  {
+    "slug": "similar-posts",
+    "name": "Similar Posts – Best Related Posts Plugin for WordPress",
+    "category": "Utilities",
+    "status": "closed_security",
+    "status_reason": "Closed on WordPress.org on Sep 1, 2023 (reason: Security Issue).",
+    "last_updated": null,
+    "active_installs": null,
+    "closed_date": "2023-09-01",
+    "closure_reason": "security-issue",
+    "wp_org_url": "https://wordpress.org/plugins/similar-posts/",
+    "summary": "Similar Posts displayed related posts with thumbnails. Switch because it was closed for a security issue, so it gets no security fixes and should be removed.",
+    "replacements": [
+      {
+        "slug": "contextual-related-posts",
+        "name": "Contextual Related Posts",
+        "active_installs": 50000,
+        "last_updated": "2026-12-17",
+        "tested_up_to": "7.2",
+        "rating": 4.8,
+        "num_ratings": 201,
+        "wp_org_url": "https://wordpress.org/plugins/contextual-related-posts/",
+        "note": "Contextual Related Posts supports thumbnails and customisable related post lists."
+      },
+      {
+        "slug": "related-posts-for-wp",
+        "name": "Related Posts for WordPress",
+        "active_installs": 10000,
+        "last_updated": "2026-10-20",
+        "tested_up_to": "7.1.5",
+        "rating": 4.6,
+        "num_ratings": 327,
+        "wp_org_url": "https://wordpress.org/plugins/related-posts-for-wp/",
+        "note": "Related Posts for WordPress shows related content with thumbnails."
+      }
+    ]
+  }
+]
